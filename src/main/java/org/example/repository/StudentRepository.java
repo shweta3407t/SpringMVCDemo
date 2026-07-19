@@ -9,7 +9,7 @@ import java.util.List;
 import java.util.Map;
 
 @Repository
-public class StudentRepository {
+public class StudentRepository     {
     private Map<Long , Student> studentDB;
 
     public StudentRepository(){

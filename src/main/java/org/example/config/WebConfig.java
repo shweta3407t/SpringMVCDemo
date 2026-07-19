@@ -6,7 +6,7 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.EnableWebMvc;
 
 @Configuration
-@ComponentScan("org.example")
+@ComponentScan(basePackages =  "org.example")
 @EnableWebMvc
 public class WebConfig {
 

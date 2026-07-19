@@ -26,7 +26,7 @@ public class Main {
         springContext.register(WebConfig.class);
 
         //dispatch servlet
-        DispatcherServlet dispatcherServlet=new DispatcherServlet();
+        DispatcherServlet dispatcherServlet=new DispatcherServlet(springContext);
 
         Tomcat.addServlet(context,"disPatcherServlet" ,dispatcherServlet);
 
